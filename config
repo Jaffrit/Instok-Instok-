@@ -1,5 +1,5 @@
 // Isi dengan config dari Firebase Console > Project settings
 window.INSTOK={
-  owner:"ahmadmuhamad7730@gmail.com",
+  owner:"ahmadmuhamad250476@gmail.com",
   firebase:{apiKey:"",authDomain:"",projectId:"",appId:""}
 };
